@@ -1,0 +1,43 @@
+h1{
+ text-align: center;
+}
+h1::first-letter{
+    color: rgb(216, 108, 25);
+}
+#question{
+     text-align: center; 
+    height: 20px;
+    background-color: rgb(229, 141, 86);
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 5px;
+    padding: 15px;
+    color: white;
+    font-size: larger;
+}
+#option{
+    text-align: center;
+background-color:rgba(219, 218, 208, 0.912);
+height: auto;
+margin-left: 35%;
+margin-right: 35%;
+margin-top: 10px;
+border-radius: 20px;
+/* flex-direction: column; */
+
+}
+#score{
+    text-align: center;
+    margin-top: 10px;
+    font-size:larger;
+}
+
+button{
+    height: 50px;
+    width: 80%;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: rgb(248, 248, 240);
+
+} 
+
